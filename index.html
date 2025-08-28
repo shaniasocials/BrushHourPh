@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brush Hour - Beauty Salon</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: #fff;
+        }
+        /* Updated hero-bg to use the new, static background image from the user and added a blur filter */
+        .hero-bg {
+            background-image: url('https://i.imgur.com/9SpWhco.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            filter: blur(2px); /* Added blur filter for a softer look */
+            transform: scale(1.02); /* Scale up slightly to prevent blur from showing edges */
+        }
+        /* Container for the content inside the hero section to counteract the blur */
+        .hero-container {
+            position: relative;
+            z-index: 10;
+        }
+        .text-custom-yellow {
+            color: #FFC107;
+        }
+        .bg-custom-yellow {
+            background-color: #FFC107;
+        }
+        .hover\:bg-custom-yellow-dark:hover {
+            background-color: #FFA000;
+        }
+        .logo-image {
+            width: 100%;
+            height: auto;
+            max-width: 120px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="https://i.imgur.com/xbsQFcP.png" alt="Brush Hour Logo" class="logo-image">
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-custom-yellow transition-colors duration-300">About</a>
+                <a href="#services" class="text-gray-600 hover:text-custom-yellow transition-colors duration-300">Services</a>
+                <a href="#gallery" class="text-gray-600 hover:text-custom-yellow transition-colors duration-300">Gallery</a>
+                <a href="#contact" class="text-gray-600 hover:text-custom-yellow transition-colors duration-300">Contact</a>
+            </div>
+            <a href="https://www.facebook.com/brush.hour.2025" target="_blank" class="hidden md:block bg-custom-yellow text-gray-900 font-semibold py-2 px-6 rounded-full shadow-lg hover:bg-custom-yellow-dark transition-colors duration-300 transform hover:scale-105">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-screen w-full flex items-center justify-center text-center p-4">
+        <div class="hero-bg absolute inset-0"></div>
+        <div class="hero-container bg-white bg-opacity-90 p-8 md:p-12 rounded-2xl shadow-2xl max-w-2xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4 leading-tight">Where every brush is a stroke of beauty</h1>
+            <p class="text-lg md:text-xl text-gray-700 mb-8">At Brush Hour, we are dedicated to providing expert beauty services with a personal touch. Come and experience the difference.</p>
+            <div class="flex flex-col items-center">
+                <!-- Primary CTA -->
+                <a href="https://www.facebook.com/brush.hour.2025" target="_blank" class="bg-custom-yellow text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-custom-yellow-dark transition-colors duration-300 transform hover:scale-105">Book Now on Facebook</a>
+                <!-- New secondary CTA for email -->
+                <a href="mailto:brushhourbymarj.com" class="mt-4 text-gray-700 hover:text-custom-yellow transition-colors duration-300 text-sm md:text-base">Or email us at brushhourbymarj.com</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-4 py-16">
+
+        <!-- About Us Section -->
+        <section id="about" class="mb-16">
+            <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://i.imgur.com/SRdHIv9.jpeg" alt="The owner of Brush Hour" class="rounded-3xl shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-custom-yellow mb-4">Our Story</h2>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        The journey of Brush Hour began with a dream and a passion for beauty. Our owner, a former OFW in Saudi Arabia, honed her skills as a beauty professional, mastering the art of manicures, hair styling, and eyebrow threading. She is an expert in her field, dedicated to perfection and client satisfaction.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Now back home in the Philippines, she has brought her world-class expertise to start a business built on skill, dedication, and heart. Every service at Brush Hour is a testament to her experience and commitment to making you look and feel your absolute best.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="mb-16 text-center">
+            <h2 class="text-3xl font-bold text-custom-yellow mb-8">Our Main Offerings</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Service Card 1: Haircut with photo -->
+                <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://i.imgur.com/cQjPfAh.jpeg" alt="Haircut service" class="w-full h-48 object-cover mb-4 rounded-lg">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Haircut</h3>
+                    <p class="text-gray-600 mb-4">A fresh new look with our expert haircutting services.</p>
+                    <span class="text-custom-yellow font-bold text-2xl">Php. 119</span>
+                </div>
+                <!-- Service Card 2: Manicure with photo -->
+                <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://i.imgur.com/0HoxYGp.jpeg" alt="Manicure service" class="w-full h-48 object-cover mb-4 rounded-lg">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Manicure</h3>
+                    <p class="text-gray-600 mb-4">Relax and rejuvenate with our professional nail care treatments.</p>
+                    <span class="text-custom-yellow font-bold text-2xl">Php. 99</span>
+                </div>
+                <!-- Service Card 3: Eyebrow Threading with photo -->
+                <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://i.imgur.com/zxFtgRu.jpeg" alt="Eyebrow Threading service" class="w-full h-48 object-cover mb-4 rounded-lg">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Eyebrow Threading</h3>
+                    <p class="text-gray-600 mb-4">Perfectly shaped eyebrows with our precise threading service.</p>
+                    <span class="text-custom-yellow font-bold text-2xl">Php. 119</span>
+                </div>
+                <!-- Service Card 4: Eyelash Extensions with photo -->
+                <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://i.imgur.com/nuRCyJM.jpeg" alt="Eyelash Extension service" class="w-full h-48 object-cover mb-4 rounded-lg">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">Eyelash Extensions</h3>
+                    <p class="text-gray-600 mb-4">Enhance your natural beauty with our professional eyelash extensions.</p>
+                    <span class="text-custom-yellow font-bold text-2xl">Php. 249</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="mb-16 text-center">
+            <h2 class="text-3xl font-bold text-custom-yellow mb-8">Our Gallery</h2>
+            <!-- Hair Gallery -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Hair</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="https://i.imgur.com/9cjo10u.jpeg" alt="Hair sample work 1" class="rounded-lg shadow-md w-full h-48 object-cover">
+                    <img src="https://i.imgur.com/eCMWjxM.jpeg" alt="Hair sample work 2" class="rounded-lg shadow-md w-full h-48 object-cover">
+                    <img src="https://i.imgur.com/7iMr4dM.jpeg" alt="Hair sample work 3" class="rounded-lg shadow-md w-full h-48 object-cover">
+                    <img src="https://i.imgur.com/hjrDeTp.jpeg" alt="Hair sample work 4" class="rounded-lg shadow-md w-full h-48 object-cover">
+                </div>
+            </div>
+            <!-- Eyebrow/Eyelashes Gallery -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Eyebrows / Eyelashes</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <img src="https://i.imgur.com/NrfmBZk.jpeg" alt="Eyebrow sample work 1" class="rounded-lg shadow-md w-full h-48 object-cover">
+                    <img src="https://i.imgur.com/emNPTxa.jpeg" alt="Eyebrow sample work 2" class="rounded-lg shadow-md w-full h-48 object-cover">
+                    <img src="https://i.imgur.com/Jf9xGPf.jpeg" alt="Eyebrow sample work 3" class="rounded-lg shadow-md w-full h-48 object-cover">
+                </div>
+            </div>
+            <!-- Manicure Gallery -->
+            <div>
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Nails / Manicure</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <img src="https://i.imgur.com/l4u1nkO.jpeg" alt="Nail sample work 1" class="rounded-lg shadow-md w-full h-48 object-cover">
+                    <img src="https://i.imgur.com/ewSPJZx.jpeg" alt="Nail sample work 2" class="rounded-lg shadow-md w-full h-48 object-cover">
+                    <img src="https://i.imgur.com/GFoeDP2.jpeg" alt="Nail sample work 3" class="rounded-lg shadow-md w-full h-48 object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="feedback" class="mb-16 text-center">
+            <h2 class="text-3xl font-bold text-custom-yellow mb-8">Client Feedback</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <img src="https://i.imgur.com/9CJzPiL.jpeg" alt="Client feedback 1" class="rounded-lg shadow-md w-full h-auto">
+                <img src="https://i.imgur.com/SYtHb5L.jpeg" alt="Client feedback 2" class="rounded-lg shadow-md w-full h-auto">
+                <img src="https://i.imgur.com/xu8jicP.jpeg" alt="Client feedback 3" class="rounded-lg shadow-md w-full h-auto">
+                <img src="https://i.imgur.com/ioBlAEU.jpeg" alt="Client feedback 4" class="rounded-lg shadow-md w-full h-auto">
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section id="contact" class="mb-16">
+            <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-custom-yellow mb-6">Connect with Us</h2>
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">Location</h3>
+                        <p class="text-gray-700">Panipuan, Mexico (Calulut Road)</p>
+                        <a href="https://maps.app.goo.gl/3CCXC1GoAhMfepjZ6?g_st=ifm" target="_blank" class="text-custom-yellow hover:underline">View on Google Maps</a>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">Contact Number</h3>
+                        <a href="tel:09613345598" class="text-gray-700 hover:text-custom-yellow transition-colors duration-300">09613345598</a>
+                    </div>
+                    <!-- New div for email address -->
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">Email</h3>
+                        <a href="mailto:brushhourbymarj.com" class="text-gray-700 hover:text-custom-yellow transition-colors duration-300">brushhourbymarj.com</a>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">Hours</h3>
+                        <p class="text-gray-700">10:00 AM - 7:00 PM</p>
+                    </div>
+                    <div class="flex justify-center mt-6">
+                        <a href="https://www.facebook.com/brush.hour.2025" target="_blank" class="bg-custom-yellow text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-custom-yellow-dark transition-colors duration-300 transform hover:scale-105">Book on Facebook</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-200 text-center py-8">
+        <p>&copy; 2025 Brush Hour. All rights reserved.</p>
+        <div class="flex justify-center space-x-4 mt-4">
+            <a href="https://www.facebook.com/brush.hour.2025" target="_blank" class="hover:text-custom-yellow transition-colors duration-300">Facebook</a>
+            <a href="#" class="hover:text-custom-yellow transition-colors duration-300">Privacy Policy</a>
+        </div>
+    </footer>
+
+</body>
+</html>
